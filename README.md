@@ -283,3 +283,11 @@ Bug reports and pull requests are welcome on GitHub at https://github.com/clacky
 ## License
 
 Available as open source under the [MIT License](https://opensource.org/licenses/MIT).
+
+
+## Terms of Use
+This project is free for non-commercial study and personal use.
+Commercial licensing requires explicit written permission from the maintainer.
+Forking for personal learning is permitted.
+## Feedback
+Open an issue for questions.

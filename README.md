@@ -291,3 +291,18 @@ Commercial licensing requires explicit written permission from the maintainer.
 Forking for personal learning is permitted.
 ## Feedback
 Open an issue for questions.
+
+
+## Acknowledgements
+
+This project would not exist without the help of many people:
+
+- All contributors who submitted PRs and issues ❤️
+- [Spring Boot](https://spring.io/projects/spring-boot) — for the framework
+- [Flyway](https://flywaydb.org/) — for database migrations
+- The open source community — for inspiration
+
+### Top Contributors
+[![Contributors](https://img.shields.io/badge/contributors-42-blue.svg)](https://github.com/Akariasasha/openclacky/graphs/contributors)
+
+Thanks also to our [sponsors and backers](#sponsors)! 💜
